@@ -1,8 +1,8 @@
 # Rendered by .github/workflows/release.yml on every vX.Y.Z tag, then pushed to
 # AgiMaulana/homebrew-proxymaxx as Casks/proxymaxx.rb. Edit this file, not the tap.
 cask "proxymaxx" do
-  version "0.9.0"
-  sha256 "844bcc28a70d104ca4822dbb368e01832a56dc96db873694aa2866582440ba05"
+  version "0.10.0"
+  sha256 "c3a31c311313112fbddc513cf71115284074d5f2fbc775e207e2607e24994ad0"
 
   url "https://github.com/AgiMaulana/ProxyMaxx/releases/download/v#{version}/ProxyMaxx-v#{version}.dmg"
   name "ProxyMaxx"
